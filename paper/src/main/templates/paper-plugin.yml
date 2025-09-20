@@ -1,0 +1,6 @@
+name: '${name}'
+main: '${group}.RESTPlugin'
+
+version: '${version}'
+api-version: '${apiVersion}'
+description: '${description}'
